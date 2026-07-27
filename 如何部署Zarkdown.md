@@ -19,4 +19,4 @@ _（警告：macOS可能会预装python 3.9.6，如果你对安装过python没�
 
 克隆完了之后需要
 
-`cd zakdown`
+`cd zarkdown`
