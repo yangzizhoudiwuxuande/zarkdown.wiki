@@ -40,7 +40,7 @@ print("Hello Zarkdown!")
 * macOS 11.0 或更高版本
 * Python 3.6 或更高版本
 
-##相关链接
+## 相关链接
 
 [GitHub 仓库](https://github.com/yangzizhoudiwuxuande/zarkdown)
 
